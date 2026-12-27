@@ -49,7 +49,7 @@ def priority_list(bundle):
     view = ranked[ranked.action.isin(chosen)][columns]
     st.dataframe(view, hide_index=True, column_config={
         "churn_risk": st.column_config.ProgressColumn("Churn risk", min_value=0, max_value=1,
-                                                      format="%.2f")})
+                                                      format="%.3f")})
     st.download_button("Download this list", view.to_csv(index=False), "contact_list.csv")
 
 
